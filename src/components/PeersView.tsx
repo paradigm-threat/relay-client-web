@@ -194,7 +194,7 @@ export function PeersView({onOpenRepo, onOpenSite, onUnsupported}: PeersViewProp
             try {
                 parsed = new URL(trimmedInput.includes('://') ? trimmedInput : `https://${trimmedInput}`)
             } catch {
-                alert('Please enter a valid URL (e.g. https://iad1.relaygateway.net or https://example.com)')
+                alert('Please enter a valid URL (e.g. https://pub1.relaygateway.net or https://example.com)')
                 return
             }
             const known = useAppState.getState().peers.map((p) => p.host)
@@ -250,7 +250,7 @@ export function PeersView({onOpenRepo, onOpenSite, onUnsupported}: PeersViewProp
                 <TSDiv tag="form" onSubmit={handleAddPeer} className="flex flex-wrap gap-2 mb-6 max-w-3xl">
                     <input
                         type="text"
-                        placeholder="https://iad1.relaygateway.net or any site with a client hook"
+                        placeholder="https://pub1.relaygateway.net or any site with a client hook"
                         value={newPeerInput}
                         onChange={(e) => setNewPeerInput(e.target.value)}
                         className="relay-input flex-1 min-w-64"
