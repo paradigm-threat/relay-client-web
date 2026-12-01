@@ -1,8 +1,7 @@
 /**
- * Shared Relay mesh chat helpers for LiveChat / ChatApp park hosts.
+ * Legacy helpers for retired LiveChat / ChatApp park hosts.
+ * Product UX is Clevertree Chat (IRC via Ergo). See docs/RELAY_CHAT.md.
  * Published at relay-web-assets assets/chat/ChatCommon.host.js
- *
- * Repo prefixes (see docs/RELAY_CHAT.md): fb | ct | pt
  */
 (function (global) {
   'use strict';

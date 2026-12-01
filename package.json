@@ -18,7 +18,8 @@
     "test:e2e:fan-edits": "playwright test -c playwright-fan-edits.config.ts",
     "serve:fan-edits": "node scripts/serve-fan-edits-gateway.mjs",
     "serve:relay": "npm run build && node scripts/serve-relay.mjs",
-    "vercel-build": "npm run build"
+    "vercel-build": "npm run build",
+    "indexnow": "node scripts/submit-indexnow.mjs"
   },
   "dependencies": {
     "react": "^19.2.0",
