@@ -19,7 +19,8 @@
     "serve:fan-edits": "node scripts/serve-fan-edits-gateway.mjs",
     "serve:relay": "npm run build && node scripts/serve-relay.mjs",
     "vercel-build": "npm run build",
-    "indexnow": "node scripts/submit-indexnow.mjs"
+    "indexnow": "node scripts/submit-indexnow.mjs",
+    "test:e2e:clevos-chrome": "playwright test -c playwright-clevos-chrome.config.ts"
   },
   "dependencies": {
     "react": "^19.2.0",
