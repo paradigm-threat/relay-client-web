@@ -30,6 +30,8 @@ mock.module('../wasm/relay_runtime_pkg/relay_runtime.js', {
     consume_render_requested: () => false,
     set_client_live: () => {},
     is_client_live: () => false,
+    set_client_live_phase: () => {},
+    get_client_live_phase: () => 0,
     get_current_theme_name: () => '',
   },
 })
@@ -159,7 +161,7 @@ test('hydrateVnode attaches handlers onto SSR markup', () => {
   assert.deepEqual(invoked, [7])
 })
 
-test('hydrateVnode returns false on tag mismatch', () => {
+test('hydrateVnode keeps SSR markup on root tag mismatch', () => {
   const container = document.createElement('div')
   container.innerHTML = '<span>x</span>'
   const vnode = {
@@ -169,7 +171,8 @@ test('hydrateVnode returns false on tag mismatch', () => {
       children: [{ Text: 'x' }],
     },
   }
-  assert.equal(hydrateVnode(vnode, container, () => {}), false)
+  assert.equal(hydrateVnode(vnode, container, () => {}), true)
+  assert.equal(container.innerHTML, '<span>x</span>')
 })
 
 test('vnodeToDom creates SVG in the SVG namespace with numeric size attrs', () => {

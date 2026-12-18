@@ -32,6 +32,8 @@ mock.module('../wasm/relay_runtime_pkg/relay_runtime.js', {
     consume_render_requested: () => false,
     set_client_live: () => {},
     is_client_live: () => false,
+    set_client_live_phase: () => {},
+    get_client_live_phase: () => 0,
     get_current_theme_name: () => '',
   },
 })
