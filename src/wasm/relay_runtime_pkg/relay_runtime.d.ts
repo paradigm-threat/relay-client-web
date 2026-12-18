@@ -160,11 +160,8 @@ export interface InitOutput {
     readonly get_version: () => [number, number];
     readonly render_css_for_web: (a: number, b: number) => [number, number];
     readonly set_theme_json: (a: number, b: number, c: number, d: number) => [number, number];
-    readonly themed_styler_free_string: (a: number) => void;
-    readonly themed_styler_render_css: (a: number) => number;
-    readonly themed_styler_version: () => number;
-    readonly wasm_bindgen__closure__destroy__h70836fd6b4c627df: (a: number, b: number) => void;
-    readonly wasm_bindgen__convert__closures_____invoke__h50d33f36c27ea276: (a: number, b: number) => void;
+    readonly wasm_bindgen__closure__destroy__h1b821b01ced29d5f: (a: number, b: number) => void;
+    readonly wasm_bindgen__convert__closures_____invoke__h36241e355a6b66d4: (a: number, b: number) => void;
     readonly __wbindgen_malloc: (a: number, b: number) => number;
     readonly __wbindgen_realloc: (a: number, b: number, c: number, d: number) => number;
     readonly __wbindgen_exn_store: (a: number) => void;

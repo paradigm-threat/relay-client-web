@@ -563,6 +563,10 @@ function __wbg_get_imports() {
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         }, arguments); },
+        __wbg_head_3cb79209fe5c12b3: function(arg0) {
+            const ret = arg0.head;
+            return isLikeNone(ret) ? 0 : addToExternrefTable0(ret);
+        },
         __wbg_height_75b0d10baf97e535: function(arg0) {
             const ret = arg0.height;
             return ret;
@@ -654,6 +658,10 @@ function __wbg_get_imports() {
             const ret = arg0.setInterval(arg1, arg2);
             return ret;
         }, arguments); },
+        __wbg_setTimeout_7f7035ad0b026458: function() { return handleError(function (arg0, arg1, arg2) {
+            const ret = arg0.setTimeout(arg1, arg2);
+            return ret;
+        }, arguments); },
         __wbg_set_7eaa4f96924fd6b3: function() { return handleError(function (arg0, arg1, arg2) {
             const ret = Reflect.set(arg0, arg1, arg2);
             return ret;
@@ -711,8 +719,8 @@ function __wbg_get_imports() {
             return ret;
         },
         __wbindgen_cast_0000000000000001: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { dtor_idx: 354, function: Function { arguments: [], shim_idx: 355, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
-            const ret = makeMutClosure(arg0, arg1, wasm.wasm_bindgen__closure__destroy__h70836fd6b4c627df, wasm_bindgen__convert__closures_____invoke__h50d33f36c27ea276);
+            // Cast intrinsic for `Closure(Closure { dtor_idx: 142, function: Function { arguments: [], shim_idx: 143, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
+            const ret = makeMutClosure(arg0, arg1, wasm.wasm_bindgen__closure__destroy__h1b821b01ced29d5f, wasm_bindgen__convert__closures_____invoke__h36241e355a6b66d4);
             return ret;
         },
         __wbindgen_cast_0000000000000002: function(arg0, arg1) {
@@ -736,8 +744,8 @@ function __wbg_get_imports() {
     };
 }
 
-function wasm_bindgen__convert__closures_____invoke__h50d33f36c27ea276(arg0, arg1) {
-    wasm.wasm_bindgen__convert__closures_____invoke__h50d33f36c27ea276(arg0, arg1);
+function wasm_bindgen__convert__closures_____invoke__h36241e355a6b66d4(arg0, arg1) {
+    wasm.wasm_bindgen__convert__closures_____invoke__h36241e355a6b66d4(arg0, arg1);
 }
 
 function addToExternrefTable0(obj) {
